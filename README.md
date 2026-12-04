@@ -58,7 +58,7 @@ passed through.
 - `charly.yml` — the `rocm:` candy entity (the `env:`, `security:`,
   `distro.fedora:` package section, and the `check:` probes) and the embedded
   `rocm-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
